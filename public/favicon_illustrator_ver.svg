@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 48 46">
+  <!-- Generator: Adobe Illustrator 29.8.11, SVG Export Plug-In . SVG Version: 2.1.1 Build 11)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ffe5ec;
+      }
+
+      .st1 {
+        fill: #951414;
+      }
+    </style>
+  </defs>
+  <rect class="st1" x="3.3" y="2.3" width="41.41" height="41.41" rx="12" ry="12"/>
+  <path class="st0" d="M24,39.47c-6.75,0-12.04-.57-12.04-10.42,0-8.22,3.66-9.84,3.66-9.84.08-8.62,1.36-12.92,3.39-12.92,2.68,0,3.22,1.43,3.41,11.97,0,0,.62-.21,1.58-.18s1.58.18,1.58.18c.21-10.77.84-11.99,3.53-11.99,2.03,0,3.19,4.31,3.28,12.93,0,0,3.66,1.63,3.66,9.84,0,9.84-5.29,10.42-12.04,10.42Z"/>
+</svg>
