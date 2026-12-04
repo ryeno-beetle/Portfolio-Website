@@ -21,6 +21,10 @@ p {
     margin-bottom: 0;
     border-radius: 2rem;
     background-color: white;
+    overflow: hidden;
+    max-width: 50rem;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 a {
@@ -31,4 +35,12 @@ a {
 img {
     width: 100%;
     border-radius: 1rem;
+}
+
+.little-img {
+    float: left;
+    max-width: 20rem;
+    height: auto;
+    margin-right: 1rem;
+    margin-left: 1rem;
 }
