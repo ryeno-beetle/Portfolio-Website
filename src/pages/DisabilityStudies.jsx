@@ -11,15 +11,18 @@ function DisabilityStudies() {
   return (
     <>
         <div className="project-block">
-            <a href={reflection3} target="_blank" rel="noopener noreferrer">
-                <h1 className="title">An Introduction to Crip Time</h1>
-            </a>
-            <a href={reflection2} target="_blank" rel="noopener noreferrer">
-                <h1 className="title">Capitalism in the Medical and Social Models of Disability</h1>
-            </a>
-            <a href={reflection1} target="_blank" rel="noopener noreferrer">
-                <h1 className="title">Max Caufield as Supercrip in <i>Life is Strange</i></h1>
-            </a>
+            <h1 className='title'>Essays from my Disability Studies class...</h1>
+            <ul>
+                <li><a href={reflection3} target="_blank" rel="noopener noreferrer">
+                    <p>An Introduction to Crip Time</p>
+                </a></li>
+                <li><a href={reflection2} target="_blank" rel="noopener noreferrer">
+                    <p>Capitalism in the Medical and Social Models of Disability</p>
+                </a></li>
+                <li><a href={reflection1} target="_blank" rel="noopener noreferrer">
+                    <p>Max Caufield as Supercrip in <i>Life is Strange</i></p>
+                </a></li>
+            </ul>
         </div>
     </>
   );
