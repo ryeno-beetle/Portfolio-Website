@@ -6,6 +6,7 @@ import Hamburger from "./components/Hamburger.jsx";
 import Home from "./pages/Home.jsx";
 import Research from "./pages/Research.jsx";
 import GamesAndInteractiveArt from './pages/GamesAndInteractiveArt.jsx';
+import DisabilityStudies from './pages/DisabilityStudies.jsx';
 
 
 function App() {
@@ -34,6 +35,8 @@ function App() {
       return (<Research />);
     } else if (page === "GamesAndInteractiveArt"){
       return (<GamesAndInteractiveArt />);
+    } else if (page === "DisabilityStudies"){
+      return (<DisabilityStudies />);
     }
   }
 
@@ -58,8 +61,9 @@ function App() {
                 <li>
                     <h1 className="navlink" onClick={onLinkClick.bind(this, "GamesAndInteractiveArt")}>games + interactive art</h1>
                 </li>
-
-                <li><h1 className="navlink">disability studies</h1></li>
+                <li>
+                    <h1 className="navlink" onClick={onLinkClick.bind(this, "DisabilityStudies")}>disability studies</h1>
+                </li>
             </ul>
         </div>
 
